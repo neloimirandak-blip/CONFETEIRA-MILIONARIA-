@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Swis721 BlkCn BT";
+  src:
+    local("Swis721 BlkCn BT"),
+    local("Swiss 721 Black Condensed BT"),
+    local("Swiss721BlkCnBT"),
+    url("/api/public/custom-font") format("woff2"),
+    url("/api/public/custom-font") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: "Swis721 BlkCn BT", sans-serif;
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-rose-intense: #D96B91;
+  --color-blush: #E8B7C5;
+  --color-pastel: #F6DCE4;
+  --color-wine: #873B5C;
+  --color-champagne: #D6B77A;
+  --color-cream: #FFF9F4;
+  --color-chocolate: #5B403A;
+  --color-ink: #493A3D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #493A3D;
+    background-color: #FFF9F4;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    overflow-wrap: break-word;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Swis721 BlkCn BT", sans-serif;
+    letter-spacing: 0.015em;
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.carousel-track {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

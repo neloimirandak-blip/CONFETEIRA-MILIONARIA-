@@ -1,0 +1,6 @@
+{
+  "name": "Confeiteira Milionária",
+  "description": "Academia digital de produção, empreendedorismo, marketing e vendas para negócios alimentares.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+name = "confeiteira-milionaria"
+compatibility_date = "2025-11-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "confeiteira_milionaria_db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "ASSETS_BUCKET"
+bucket_name = "confeiteira-milionaria-assets"
+
+[vars]
+APP_NAME = "Confeiteira Milionária"
